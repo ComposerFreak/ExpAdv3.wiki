@@ -98,4 +98,15 @@ Expression 3 supports user defined functions.
     }
 
 #### Delegates
-Delegates are used to define templates that can later be assigned by a user function.
+Delegates are function templates and are used by the compiler to retain information about a functions parameters as well as its return values. This will be covered in depth in a later section.
+
+    function type variable([type,]*) {
+        return number
+    end
+
+    function string example(string, string) {
+        return 1
+    }
+
+The number that appears after return is the amount of values returned of type.
+
