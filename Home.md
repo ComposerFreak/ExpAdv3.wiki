@@ -110,3 +110,23 @@ Delegates are function templates and are used by the compiler to retain informat
 
 The number that appears after return is the amount of values returned of type.
 
+### Expressions
+#### Operators
+##### Ternary (Conditional)
+
+    Expression ? Expression : Expression
+
+##### Logical Or
+    Expression || Expression
+
+##### Logical And
+    Expression && Expression
+
+##### Binary Xor
+    Expression ^^ Expression
+
+##### Binary Or
+    Expression | Expression
+
+##### Binary And
+    Expression & Expression
