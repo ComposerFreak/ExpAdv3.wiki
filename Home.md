@@ -157,13 +157,15 @@ The number that appears after return is the amount of values returned of type.
     Expression != Expression
     
 ##### Equal To One Or More
-In expression 3 you can compare 1 value against multiple values at once.
+This is a nifty addition to expression 3 that allows you to compare if 1 value is equal to any of a list of values.
 
     Expression == [[Expression,*]]
 
     1 == [1, 2, 3]
 
 ##### Not Equal To All
+Just like the previous this allows you to compare if 1 value not is equal to any of a list of values.
+
     Expression != [[Expression,*]]
     
 ##### Grater Than
