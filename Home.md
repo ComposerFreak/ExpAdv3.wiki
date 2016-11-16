@@ -30,8 +30,8 @@ These brackets can be omitted causing only the first line to be used as the bloc
 #### If Statement
 An if statement is a conditional statement that will execute a block of code only under certain conditions.
 
-    if (condition) block
-    elseif (condition) block
+    if (Condition) block
+    elseif (Condition) block
     else block`
 
 #### Server and Client Statement
