@@ -69,3 +69,20 @@ Assignments are used to assign a value to an existing variable.
     first, last = "John", "Doe";
 
 ##### Arithmetic assignment statement
+Arithmetic assignments are used to perform an arithmetic operation on a variable and then assign the result of that operation to the variable.
+
+###### Additon
+     variable[, variable]* += expression[, expression]*;
+     exampleVar, anotherVar += 100, 200;
+###### Subtraction
+     variable[, variable]* -= expression[, expression]*;
+     exampleVar, anotherVar += 100, 200;
+###### Division
+     variable[, variable]* \= expression[, expression]*;
+     exampleVar, anotherVar += 100, 200;
+###### Multiplication
+     variable[, variable]* *= expression[, expression]*;
+     exampleVar, anotherVar += 100, 200;
+     
+
+
