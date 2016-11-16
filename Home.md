@@ -78,15 +78,15 @@ Arithmetic assignments are used to perform an arithmetic operation on a variable
 ###### Subtraction
      variable[, variable]* -= expression[, expression]*;
 
-     exampleVar, anotherVar += 100, 200;
+     exampleVar, anotherVar -= 100, 200;
 ###### Division
      variable[, variable]* \= expression[, expression]*;
 
-     exampleVar, anotherVar += 100, 200;
+     exampleVar, anotherVar \= 100, 200;
 ###### Multiplication
      variable[, variable]* *= expression[, expression]*;
 
-     exampleVar, anotherVar += 100, 200;
+     exampleVar, anotherVar *= 100, 200;
      
 #### User Function statement
 Expression 3 supports user defined functions.
