@@ -37,10 +37,6 @@ An if statement is a conditional statement that will execute a block of code onl
 #### Server and Client Statement
 These statements will only execute a block of code based on if the code is running server side or client side.
 
-    server {
-        // This is an example server statement.
-    }
+    server block
 
-    client {
-        // This is an example client statement.
-    }
+    client block
