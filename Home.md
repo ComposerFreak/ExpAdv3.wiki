@@ -102,7 +102,7 @@ Delegates are function templates and are used by the compiler to retain informat
 
     function type variable([type,]*) {
         return number
-    end
+    }
 
     function string example(string, string) {
         return 1
