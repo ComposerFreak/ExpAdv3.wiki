@@ -88,5 +88,14 @@ Arithmetic assignments are used to perform an arithmetic operation on a variable
 
      exampleVar, anotherVar += 100, 200;
      
+#### User Function statement
+Expression 3 supports user defined functions.
 
+    function type variable([type parameter,]*) block
 
+    function int example(int a, int b) {
+        return a + b;
+    }
+
+#### Delegates
+Delegates are used to define templates that can later be assigned by a user function.
