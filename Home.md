@@ -42,9 +42,24 @@ These statements will only execute a block of code based on if the code is runni
     client block
 
 #### Assignments
-
+All assignment statements in expression 3 can be used to assign one or more values at once.#
+ 
 ##### Definition statement
+When defining a variable it is important to note that it is nested to its current block.
+
+    class variable[, variable]* = expression[, expression]*;
+
+    number a = 7;
+    string first, last = "John", "Doe";
 
 ##### Global definition statement
+Same as a definition statement except defines a global variable, these variables are not nested to there current block.
 
-##### Assignment statment
+    global class variable[, variable]* = expression[, expression]*;
+
+    global number a = 7;
+    global string first, last = "John", "Doe";
+    
+##### Assignment statement
+
+##### Arithmetic assignment statement
