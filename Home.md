@@ -198,7 +198,7 @@ The casting operator takes a class. The Compiler will then try to convert the va
 #### Constructors
 A Constructor is used to create an object.
 
-    new Class(expression[, expression]*)
+    new Class([expression,]*)
 
     new vector.3d(1, 1, 1)
 
