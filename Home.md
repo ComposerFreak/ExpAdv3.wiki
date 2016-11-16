@@ -8,9 +8,9 @@ Expression 3 uses a language based on expression advanced 2 but is closer to c#,
 
 #### Blocks
 In expression 3 a block of code is wrapped in curly brackets.
-'    {
-        // Example
-    }'
+`    {`
+        `// Example`
+    `}`
 These brackets can be omitted causing only the first line to be used as the block.
 #### If Statement
 An if statement is a conditional statement that will execute a block of code only under certain conditions.
