@@ -156,6 +156,16 @@ The number that appears after return is the amount of values returned of type.
 ##### Not Equal To
     Expression != Expression
     
+##### Equal To One Or More
+In expression 3 you can compare 1 value against multiple values at once.
+
+    Expression == [[Expression,*]]
+
+    1 == [1, 2, 3]
+
+##### Not Equal To All
+    Expression != [[Expression,*]]
+    
 ##### Grater Than
     Expression > Expression
     
