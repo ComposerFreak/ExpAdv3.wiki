@@ -61,5 +61,11 @@ Same as a definition statement except defines a global variable, these variables
     global string first, last = "John", "Doe";
     
 ##### Assignment statement
+Assignments are used to assign a value to an existing variable.
+
+    variable[, variable]* = expression[, expression]*;
+
+    a = 7;
+    first, last = "John", "Doe";
 
 ##### Arithmetic assignment statement
