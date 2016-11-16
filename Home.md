@@ -40,3 +40,11 @@ These statements will only execute a block of code based on if the code is runni
     server block
 
     client block
+
+#### Assignments
+
+##### Definition statement
+
+##### Global definition statement
+
+##### Assignment statment
