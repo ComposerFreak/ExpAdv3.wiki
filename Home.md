@@ -23,8 +23,9 @@ In expression 3 a block of code is wrapped in curly brackets.
         // Example
     }
 
-### Statements
 These brackets can be omitted causing only the first line to be used as the block.
+
+### Statements
 
 #### If Statement
 An if statement is a conditional statement that will execute a block of code only under certain conditions.
@@ -32,3 +33,14 @@ An if statement is a conditional statement that will execute a block of code onl
     if (condition) block
     elseif (condition) block
     else block`
+
+#### Server and Client Statement
+These statements will only execute a block of code based on if the code is running server side or client side.
+
+    server {
+        // This is an example server statement.
+    }
+
+    client {
+        // This is an example client statement.
+    }
