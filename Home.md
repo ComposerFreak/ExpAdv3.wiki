@@ -202,3 +202,26 @@ A Constructor is used to create an object.
 
     new vector.3d(1, 1, 1)
 
+##### Call Operator
+In expression 3 some objects can be called, user functions being the main one.
+
+    Value([Expression,]*)
+
+    //No good examples currently exist.
+
+
+#### Functions and Libraries
+In expression 3 all functions exist with in a library.
+
+    Library.Function([Expression,]*)
+
+    debug.print(278)
+
+#### Methods
+
+    Value.Method([Expression,]*)
+
+    "string".find("s")
+
+
+
