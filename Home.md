@@ -1,0 +1,17 @@
+# Expression Three
+## Syntax
+### Work in progress
+The compiler for Expression 3 is a huge work in progress and there for the syntax of this language is likly to change over the course of its development.
+### Similarities
+Expression 3 uses a language based on expression advanced 2 but is closer to c#, it is often described as a lua and c# mash up.
+### Statements
+
+#### Blocks
+In expression 3 a block of code is wrapped in curly brackets.
+`{
+// Example
+}`
+These brackets can be omitted causing only the first line to be used as the block.
+#### If Statement
+An if statement is a conditional statement that will execute a block of code only under certain conditions.
+
