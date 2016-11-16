@@ -34,12 +34,28 @@ An if statement is a conditional statement that will execute a block of code onl
     elseif (Condition) block
     else block`
 
+    if (false) {
+        debug.print(0)
+    } elseif (false) {
+        debug.print(1)
+    } else {
+        debug.print(2)
+    }
+
 #### Server and Client Statement
 These statements will only execute a block of code based on if the code is running server side or client side.
 
     server block
 
     client block
+
+    server {
+        debug.print("server");
+    }
+
+    client {
+        debug.print("client");
+    }
 
 #### Assignments
 All assignment statements in expression 3 can be used to assign one or more values at once.#
