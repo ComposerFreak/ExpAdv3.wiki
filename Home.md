@@ -130,3 +130,75 @@ The number that appears after return is the amount of values returned of type.
 
 ##### Binary And
     Expression & Expression
+
+##### Binary And
+    Expression & Expression
+
+##### Equal To
+    Expression == Expression
+    
+##### Not Equal To
+    Expression != Expression
+    
+##### Grater Than
+    Expression > Expression
+    
+##### Less Than
+    Expression < Expression
+    
+##### Grater Or Equal To
+    Expression >= Expression
+    
+##### Less or Equal To
+    Expression <= Expression
+    
+##### Binary Shift Left
+    Expression << Expression
+    
+##### Binary Shift Right
+    Expression >> Expression
+    
+##### Addition
+    Expression + Expression
+    
+##### Subtraction
+    Expression - Expression
+    
+##### Division
+    Expression / Expression
+    
+##### Multiplication
+    Expression * Expression
+    
+##### Exponent
+    Expression ^ Expression
+    
+##### Modulus
+    Expression % Expression
+
+##### Positive
+    +Expression
+
+##### Negative
+    -Expression
+
+##### Not
+    !Expression
+
+##### Lengh
+    #Expression
+
+##### Cast
+The casting operator takes a class. The Compiler will then try to convert the value on the right to that class.
+
+    (Class) Expression
+
+    number i = (number) 101;
+
+#### Constructors
+A Constructor is used to create an object.
+
+    new Class(expression[, expression]*)
+
+    new vector.3d(1, 1, 1)
+
