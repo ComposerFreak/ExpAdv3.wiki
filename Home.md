@@ -251,5 +251,20 @@ In expression 3 all functions exist with in a library.
 
     "string".find("s")
 
+#### Events
+    
+Events are lambda based callbacks that are used to repsond to events outside the main execution.
+Events work simular to the hook system in gmod lua.
+
+    event.add(string event name, string callback id, function callback )
+
+    event.add("Think", "example", function() { system.print("think") })
+
+Simularly you can remove event call backs
+    
+    event.remove(string event name, string callback id)
+
+    event.remove("Think", "example")
+
 
 
