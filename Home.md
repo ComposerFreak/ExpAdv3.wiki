@@ -116,11 +116,11 @@ Expression 3 supports user defined functions.
 #### Delegates
 Delegates are function templates and are used by the compiler to retain information about a functions parameters as well as its return values. This will be covered in depth in a later section.
 
-    function type variable([type,]*) {
+    delegate type variable([type,]*) {
         return number
     }
 
-    function string example(string, string) {
+    delegate string example(string, string) {
         return 1
     }
 
