@@ -4,6 +4,33 @@
 The compiler for Expression 3 is a huge work in progress and there for the syntax of this language is likly to change over the course of its development.
 ### Similarities
 Expression 3 uses a language based on expression advanced 2 but is closer to c#, it is often described as a lua and c# mash up.
+### Directives
+The expression 3 language contains directives that work almost the same way as they did in e2.
+All directives are prefixed with the @ character and should appear before any statements or expressions in your code. Unlike E2 directives can appear after comments.
+
+#### Name directive
+This directive is used to set the name of the Gate the code has been uploaded to.
+
+    @name "Example - E3";
+
+#### Model directive
+This directive is used to set the model of any newly created chip using this code.
+
+    @model "models/nezzkryptic/e3_chip.mdl";
+
+#### Wiremod imports and outports
+Just like in E2, expression 3 uses directives for creating wiremod inputs and outputs. These directives do not follow the usual rules and can appear any where in your code.
+
+    @input number A, B, C;
+
+The above example creates 3 variables A, B, and C of type number, these variables will be updated when the input of the same name is changed.
+
+    @output number A, B, C;
+
+The output directive is basically the same as the input directive how ever the wire output will be updated a triggered at the end of the execution with the value of the corresponding variable.
+
+If either of these 2 directives appear inside a nested block (e.g if statment) the variables created will also be nested to that block.
+
 #### Comments
 Expression 3 support 2 styles of comments.
 Single line
