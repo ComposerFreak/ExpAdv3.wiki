@@ -326,14 +326,14 @@ Lets look at an example of a user class.
 
 ##### Class Statment
 
-We start with the class statment, witch defines the classes name in our example it is 'vec'.
+We start with the class statment, which defines the classes name in our example it is 'vec'.
 
     class className {
     }
 
-##### Atributes
+##### attributes
 
-Next your notice we define some variables inside the classes main block of statments, variables defined here are actualy known as atributes. These atributes will always default to the value they are defined, however each instance of a class is seperate to that of other instances of the same class.
+Next your notice we define some variables inside the classes main block of statments, variables defined here are actualy known as attributes. These attributes will always default to the value they are defined, however each instance of a class is seperate to that of other instances of the same class.
 
     class myClass{
         int var = value;
@@ -345,19 +345,19 @@ Our next statment is the constructor this is whats called when we need a new ins
 
     new vec(1,2,3);
 
-A constructor statment is always the keyword constructor followed by the name of the current class and then its paramaters. A constructor will always contain the a variable called 'this' witch is the new instance of the class and is the return value of the constructor.
+A constructor statment is always the keyword constructor followed by the name of the current class and then its paramaters. A constructor will always contain the a variable called 'this' which is the new instance of the class and is the return value of the constructor.
 
-You will also notice that here that atributes on a class can be accessed directly of the instance of the class.
+You will also notice that here that attributes on a class can be accessed directly of the instance of the class.
 
-    int example = classObj.atribute
+    int example = classObj.attribute
 
-    classObj.atribute = example;
+    classObj.attribute = example;
 
 This will also work outside of the class statment.
 
 ##### Methods
 
-User classes use methods for functionality, A method is almost the same as a user function however just like a constructor it also has a variable called 'this' witch is the instance of the class.
+User classes use methods for functionality, A method is almost the same as a user function however just like a constructor it also has a variable called 'this' which is the instance of the class.
 
    method returnType methodName() {
       //This is a method.
