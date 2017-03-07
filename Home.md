@@ -1,7 +1,7 @@
 # Expression Three
 ## Syntax
 ### Work in progress
-The compiler for Expression 3 is a huge work in progress and there for the syntax of this language is likly to change over the course of its development.
+The compiler for Expression 3 is a huge work in progress and there for the syntax of this language is likely to change over the course of its development.
 ### Similarities
 Expression 3 uses a language based on expression advanced 2 but is closer to c#, it is often described as a lua and c# mash up.
 ### Directives
@@ -240,7 +240,7 @@ Just like the previous this allows you to compare if 1 value not is equal to any
 ##### Not
     !Expression
 
-##### Lengh
+##### Length
     #Expression
 
 ##### Cast
@@ -280,14 +280,14 @@ In expression 3 all functions exist with in a library.
 
 #### Events
     
-Events are lambda based callbacks that are used to repsond to events outside the main execution.
-Events work simular to the hook system in gmod lua.
+Events are lambda based callbacks that are used to respond to events outside the main execution.
+Events work similar to the hook system in gmod lua.
 
     event.add(string event name, string callback id, function callback )
 
     event.add("Think", "example", function() { system.print("think") })
 
-Simularly you can remove event call backs
+Similarly you can remove event call backs
     
     event.remove(string event name, string callback id)
 
@@ -324,16 +324,16 @@ Lets look at an example of a user class.
         }
     }
 
-##### Class Statment
+##### Class Statement
 
-We start with the class statment, which defines the classes name in our example it is 'vec'.
+We start with the class statement, which defines the classes name in our example it is 'vec'.
 
     class className {
     }
 
 ##### attributes
 
-Next your notice we define some variables inside the classes main block of statments, variables defined here are actualy known as attributes. These attributes will always default to the value they are defined, however each instance of a class is seperate to that of other instances of the same class.
+Next your notice we define some variables inside the classes main block of statements, variables defined here are actually known as attributes. These attributes will always default to the value they are defined, however each instance of a class is separate to that of other instances of the same class.
 
     class myClass{
         int var = value;
@@ -341,11 +341,11 @@ Next your notice we define some variables inside the classes main block of statm
 
 ##### Constructor
 
-Our next statment is the constructor this is wats called when we need a new instance of that class e.g
+Our next statement is the constructor this is whats called when we need a new instance of that class e.g
 
     new vec(1,2,3);
 
-A constructor statment is always the keyword constructor followed by the name of the current class and then its paramaters. A constructor will always contain the a variable called 'this' which is the new instance of the class and is the return value of the constructor.
+A constructor statement is always the keyword constructor followed by the name of the current class and then its parameters. A constructor will always contain the a variable called 'this' which is the new instance of the class and is the return value of the constructor.
 
 You will also notice that here that attributes on a class can be accessed directly of the instance of the class.
 
@@ -353,7 +353,7 @@ You will also notice that here that attributes on a class can be accessed direct
 
     classObj.attribute = example;
 
-This will also work outside of the class statment.
+This will also work outside of the class statement.
 
 ##### Methods
 
@@ -367,7 +367,7 @@ User classes use methods for functionality, A method is almost the same as a use
     
 E3 currently only supports 1 operator for user class as all other operations can be replicated using methods.
 
-The tostring operator must return a string and is used when every trying to concatinate your object or running a string conversion. This means that instaed of creating an operator for addition or subtraction you would create a method to this this for you. If you look at the provided example, if we wanted to add two differnt vec objects together we would have to do
+The tostring operator must return a string and is used when ever trying to concatenate your object or running a string conversion. This means that instead of creating an operator for addition or subtraction you would create a method to this this for you. If you look at the provided example, if we wanted to add two different vec objects together we would have to do
 
     vec a = new vec(1,2,3);
     vec b = new vec(4,5,6);
