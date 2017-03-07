@@ -293,5 +293,78 @@ Simularly you can remove event call backs
 
     event.remove("Think", "example")
 
+#### User Classes
 
+E3 provides a user class system, this means that anybody can create an object suited around their needs.
 
+##### Example Class
+
+Lets look at an example of a user class.
+
+    class vec {
+        int x = 0;
+        int y = 0;
+        int z = 0;
+        constructor vec(int x, int y, int z) {
+            this.x = x;
+            this.y = y;
+            this.z = z;
+        }
+        method vector toVector() {
+            return new vector(x, y, z);
+        }
+        method vec add(vec a) {
+            return new vec(x + a.x, y + a.y, z + a.z);
+        }
+        method vec sub(vec a) {
+            return new vec(x - a.x, y - a.y, z - a.z);
+        }
+        tostring() {
+            return "vec(" + x + "," + y + "," + z + ")";
+        }
+    }
+
+##### Class Statment
+
+We start with the class statment, witch defines the classes name in our example it is 'vec'.
+
+    class className {
+    }
+
+##### Atributes
+
+Next your notice we define some variables inside the classes main block of statments, variables defined here are actualy known as atributes. These atributes will always default to the value they are defined, however each instance of a class is seperate to that of other instances of the same class.
+
+    class myClass{
+        int var = value;
+    }
+
+##### Constructor
+
+Our next statment is the constructor this is whats called when we need a new instance of that class e.g
+
+    new vec(1,2,3);
+
+A constructor statment is always the keyword constructor followed by the name of the current class and then its paramaters. A constructor will always contain the a variable called 'this' witch is the new instance of the class and is the return value of the constructor.
+
+You will also notice that here that atributes on a class can be accessed directly of the instance of the class.
+
+    int example = classObj.atribute
+
+    classObj.atribute = example;
+
+This will also work outside of the class statment.
+
+##### Methods
+
+User classes use methods for functionality, A method is almost the same as a user function however just like a constructor it also has a variable called 'this' witch is the instance of the class.
+
+   method returnType methodName() {
+      //This is a method.
+   }
+
+##### Operators
+    
+E3 currently only supports 1 operator for user class as all other operations can be replicated using methods.
+
+The tostring operator must return a string and is used when every trying to concatinate your object or running a string conversion.
