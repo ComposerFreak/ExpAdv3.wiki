@@ -367,4 +367,8 @@ User classes use methods for functionality, A method is almost the same as a use
     
 E3 currently only supports 1 operator for user class as all other operations can be replicated using methods.
 
-The tostring operator must return a string and is used when every trying to concatinate your object or running a string conversion.
+The tostring operator must return a string and is used when every trying to concatinate your object or running a string conversion. This means that instaed of creating an operator for addition or subtraction you would create a method to this this for you. If you look at the provided example, if we whante dto add two differnt vec objects together we would have to do
+
+    vec a = new vec(1,2,3);
+    vec b = new vec(4,5,6);
+    vec total = a.add(b);
