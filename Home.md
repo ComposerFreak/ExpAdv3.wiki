@@ -305,7 +305,7 @@ Lets look at an example of a user class.
         int x = 0;
         int y = 0;
         int z = 0;
-        constructor vec(int x, int y, int z) {
+        vec(int x, int y, int z) {
             this.x = x;
             this.y = y;
             this.z = z;
@@ -345,7 +345,7 @@ Our next statement is the constructor this is whats called when we need a new in
 
     new vec(1,2,3);
 
-A constructor statement is always the keyword constructor followed by the name of the current class and then its parameters. A constructor will always contain the a variable called 'this' which is the new instance of the class and is the return value of the constructor.
+A constructor statement is always the name of the current class and then its parameters. A constructor will always contain the a variable called 'this' which is the new instance of the class and is the return value of the constructor.
 
 You will also notice that here that attributes on a class can be accessed directly of the instance of the class.
 
