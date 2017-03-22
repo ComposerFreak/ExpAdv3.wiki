@@ -19,7 +19,7 @@ This directive is used to set the model of any newly created chip using this cod
     @model "models/nezzkryptic/e3_chip.mdl";
 
 #### Include directive
-This directive is used to include additonal code to your script. this is very useful when creating libraries and user classes to be used across multiple gates.
+This directive is used to include additonal code to your script. This can be very useful when creating libraries and user classes to be used across multiple gates.
 
     @include "example_include";
 
