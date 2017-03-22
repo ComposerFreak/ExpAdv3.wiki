@@ -18,6 +18,13 @@ This directive is used to set the model of any newly created chip using this cod
 
     @model "models/nezzkryptic/e3_chip.mdl";
 
+#### Include directive
+This directive is used to include additonal code to your script. this is very useful when creating libraries and user classes to be used across multiple gates.
+
+    @include "example_include";
+
+The above example will include the script located at data/golem/example_include.txt
+
 #### Wiremod imports and outports
 Just like in E2, expression 3 uses directives for creating wiremod inputs and outputs. These directives do not follow the usual rules and can appear any where in your code.
 
