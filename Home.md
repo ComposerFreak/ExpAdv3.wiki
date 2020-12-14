@@ -169,7 +169,7 @@ Expression 3 supports 2 types of inline functions as expressions.
 
 These can be used to define a function with in a statment.
 
-    timer.Simple("test", 1, 1, () => { console.log("timer"); });
+    timer.Simple("test", 1, 1, () => { system.print("timer"); });
 
 ### Expressions
 #### Operators
