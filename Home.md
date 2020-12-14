@@ -160,6 +160,17 @@ Delegates are function templates and are used by the compiler to retain informat
 
 The number that appears after return is the amount of values returned of type.
 
+#### Inline Functions
+Expression 3 supports 2 types of inline functions as expressions.
+
+    function(int a, int b) { return a + b; }
+
+    (int a, int b) => { return a + b; }
+
+These can be used to define a function with in a statment.
+
+    timer.Simple("test", 1, 1, () => { console.log("timer"); });
+
 ### Expressions
 #### Operators
 ##### Ternary (Conditional)
