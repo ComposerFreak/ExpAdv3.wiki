@@ -79,17 +79,26 @@ An if statement is a conditional statement that will execute a block of code onl
 #### Server and Client Statement
 These statements will only execute a block of code based on if the code is running server side or client side.
 
-    server block
-
-    client block
+server block:
 
     server {
         debug.print("server");
     }
 
+client block:
+
     client {
         debug.print("client");
     }
+
+##### Server and Client Directives
+You can also use @server or @client directives to define server side or client side only gates.
+These must be called at the top of your code and disable the use of server and client code blocks.
+
+    @server;
+
+
+    @client;
 
 #### Assignments
 All assignment statements in expression 3 can be used to assign one or more values at once.#
