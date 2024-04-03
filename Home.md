@@ -36,7 +36,18 @@ The above example creates 3 variables A, B, and C of type number, these variable
 
 The output directive is basically the same as the input directive how ever the wire output will be updated a triggered at the end of the execution with the value of the corresponding variable.
 
-If either of these 2 directives appear inside a nested block (e.g if statment) the variables created will also be nested to that block.
+If either of these 2 directives appear inside a nested block (e.g if statement) the variables created will also be nested to that block.
+
+Wired input and outputs are considered synced variables when defined in shared space. Wiremod inputs & outputs can not be defined client side and should always appear inside a server side code block when synchronisation is not necessary.
+
+#### Synced Variables
+Because E3 can run both server & client side, variables defined on the server side are not accessible client side. To alleviate this the Synced directive has been added.
+
+    @synced number A, B, C;
+
+Synced variables must only be defined in shared space and act as global variables. Synced variables can only be read client side and can only be assigned server side. Synced variables are synced every second the gate is running but synchronisation is not always guaranteed.
+
+Synced variables use net messages and should be used sparingly.
 
 #### Comments
 Expression 3 support 2 styles of comments.
